@@ -16,6 +16,6 @@
   "known_limitations": [
     "Only the mandatory courses are completed, so there are no elective courses on the site yet",
     "The SFM animation work has no public link",
-    "Automated checks ran only in Chromium on the local files, not yet on the deployed site or other browsers"
+    "Automated checks ran only in Chromium on local files; the deployed site was checked by hand on a computer and by a friend on one iPhone"
   ]
 }

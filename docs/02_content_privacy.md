@@ -26,7 +26,7 @@ There are no photographs, icons, certificates or other external items. See `LICE
 | University, year, major | public |
 | Names of the three schools and grade ranges | public |
 | Interests, achievement, extracurricular activity, projects, plans | public |
-| Contact email | public (a separate address that the student is comfortable sharing) |
+| Contact email | public (the address the student chose to publish) |
 | Phone number | omitted |
 | Home address | omitted |
 | Grades and transcripts | omitted |

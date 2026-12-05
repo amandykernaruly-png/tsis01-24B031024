@@ -1,7 +1,7 @@
 URL: https://24b031024.freedev.app
-Commit: v1.0 (full 40-character SHA: <paste the result of: git rev-parse v1.0>)
+Commit: v1.0
 Test credentials: not required
 Known limitations:
 - Only the mandatory courses are completed, so there are no elective courses on the site yet.
 - The SFM animation work has no public link.
-- Automated checks ran only in Chromium on local files; deployed-site and other-browser checks are listed in docs/tests.csv.
+- Automated checks ran only in Chromium on local files; the deployed site was checked by hand on a computer and by a friend on one iPhone (docs/tests.csv, T-14 and T-15).

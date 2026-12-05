@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-Traceability: every acceptance criterion (AC-01 to AC-09) is linked to a test in `docs/tests.csv`. Test results are in the same file.
+Traceability: every acceptance criterion (AC-01 to AC-09) is linked to a test in `docs/tests.csv`. Test results are in the same file: 17 tests, 17 PASS (T-01 to T-13 automated, T-14 to T-17 on the hosted site).
 
 ## Automated checks
 
@@ -13,11 +13,15 @@ Result: 13 tests, 13 PASS (T-01 to T-13):
 - all 9 anchor links work; meta charset and viewport present; no image without alt; 8 `data-section` blocks present
 - no `http://` assets and no console errors; no phone-like number in the text
 
-Not covered yet: browsers other than Chromium, and the deployed site.
+Not covered by the automated tests: browsers other than Chromium and the deployed site (the deployed site was checked by hand, see below).
+
+## Hosted-site checks (manual, by the student)
+
+Date: 2026-12-05. The student opened `https://24b031024.freedev.app` on a computer (T-14, Russian view) and used the site; no defects or errors were found. T-16: the Kazakh view was also checked on the hosted site on a computer; Kazakh letters are shown correctly (screenshot `docs/evidence/hosted_desktop_kk.png`, only the top of the page is visible in it). T-17: the Kazakh view was checked on the hosted site on a phone at 22:29; Kazakh letters are shown correctly and the page fits the screen (screenshot `docs/evidence/hosted_mobile_kk.png`, only the top of the page is visible in it). The test by another person is in the next section (T-15). Screenshots: `docs/evidence/hosted_desktop.png` and `docs/evidence/hosted_mobile.png` (dark theme; the pressed language button has dark text, which confirms that the contrast fix is live).
 
 ## Manual user testing
 
-Status: not yet performed. To do: another person opens the site on a phone and a computer, switches all three languages, and the results (name, date, defects, corrections) are written here and added to `docs/tests.csv`.
+Date and time: 2026-12-05, 22:11. Tester: a friend of the student (the name is not published, see `docs/02_content_privacy.md`). Device: the friend's own iPhone 14 Pro. The friend opened `https://24b031024.freedev.app` and used the site; no defects or errors were found (T-15). Screenshot: `docs/evidence/hosted_mobile.png` (English view, dark theme). The result was reported to the student, who wrote it down. Defects: none, so no corrections were needed.
 
 ## Defects and corrections
 

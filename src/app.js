@@ -26,8 +26,8 @@ var T = {
     prj_title:"Проекты", prj_1:"Анимация в SFM — учебные работы; публичной ссылки пока нет.",
     prj_2:"Этот сайт — создан с помощью ИИ (vibe coding) по документированному процессу: требования, дизайн, тесты, запуск.",
     prj_3:"Автоматический переводчик для игр на Ren'Py — сделал по просьбе знакомого.",
-    pl_title:"Планы на будущее", pl_1:"Мой идеал — стать разработчиком приложений для Windows и, если получится, для всех компьютерных платформ.",
-    pl_2:"Для этого — найти хорошую работу в своей сфере; если не получится, поступить в магистратуру и параллельно искать работу по специальности.", pl_3:"Работа учителем — один из возможных вариантов в будущем.",
+    pl_title:"Планы на будущее", pl_1:"Работать в сфере разработки приложений для ПК, в основном для Windows, а в идеале — для всех операционных систем.",
+    pl_2:"Если не получится найти работу — поступить в магистратуру и после неё снова попробовать устроиться в сфере разработки.", pl_3:"Если и так не получится или меня не возьмут — работать учителем и на полставки фрилансером, чтобы улучшать портфолио для будущих работ.",
     ct_title:"Контакты", ct_text:"Лучший способ связаться — написать на почту:",
     pv_title:"Приватность", pv_text:"На сайте нет номера телефона, домашнего адреса, оценок и документов. Я публикую только те сведения, которыми готов делиться.",
     footer:"TSIS #01 · Software Engineering"
@@ -50,8 +50,8 @@ var T = {
     prj_title:"Жобалар", prj_1:"SFM анимациясы — оқу жұмыстары; әзірге жария сілтеме жоқ.",
     prj_2:"Осы сайт — жасанды интеллект көмегімен (vibe coding) құжатталған процесс бойынша жасалды: талаптар, дизайн, тестілеу, іске қосу.",
     prj_3:"Ren'Py ойындарына арналған автоматты аудармашы — таныстың өтініші бойынша жасадым.",
-    pl_title:"Болашақ жоспарлары", pl_1:"Менің арманым — Windows үшін, ал мүмкін болса барлық компьютер платформалары үшін қолданба әзірлеушісі болу.",
-    pl_2:"Ол үшін — өз саламда жақсы жұмыс табу; болмаса, магистратураға түсіп, сонымен бірге мамандығым бойынша жұмыс іздеу.", pl_3:"Мұғалім болып жұмыс істеу — болашақтағы мүмкін нұсқалардың бірі.",
+    pl_title:"Болашақ жоспарлары", pl_1:"Компьютерге арналған қолданбалар әзірлеу саласында жұмыс істеу, негізінен Windows үшін, ал мінсіз жағдайда — барлық операциялық жүйелер үшін.",
+    pl_2:"Жұмыс табылмаса — магистратураға түсіп, оны аяқтағаннан кейін әзірлеу саласында қайтадан жұмыс табуға тырысу.", pl_3:"Ол да болмаса немесе мені алмаса — мұғалім болып және жарты ставкаға фрилансер ретінде жұмыс істеу, болашақ жұмыстар үшін портфолионы жақсарту мақсатында.",
     ct_title:"Байланыс", ct_text:"Байланысудың ең жақсы жолы — поштаға жазу:",
     pv_title:"Құпиялылық", pv_text:"Сайтта телефон нөмірі, үй мекенжайы, бағалар және құжаттар жоқ. Мен тек бөлісуге дайын мәліметтерді ғана жариялаймын.",
     footer:"TSIS #01 · Software Engineering"
@@ -74,8 +74,8 @@ var T = {
     prj_title:"Projects", prj_1:"SFM animation — practice work; there is no public link yet.",
     prj_2:"This website — built with AI help (vibe coding) in a documented process: requirements, design, tests, launch.",
     prj_3:"Automatic translator for Ren'Py games — made at the request of an acquaintance.",
-    pl_title:"Future plans", pl_1:"My ideal is to become a Windows application developer and, if possible, to develop for all computer platforms.",
-    pl_2:"To get there, find a good job in my field; if that is not possible, start a master's degree and look for a job in my field at the same time.", pl_3:"Working as a teacher is one possible option in the future.",
+    pl_title:"Future plans", pl_1:"Work in PC application development, mainly for Windows and ideally for all operating systems.",
+    pl_2:"If I cannot find a job, start a master's degree and then try again to find a job in development.", pl_3:"If that fails or I am not hired, work as a teacher and part-time as a freelancer to improve my portfolio for future jobs.",
     ct_title:"Contact", ct_text:"The best way to reach me is by email:",
     pv_title:"Privacy", pv_text:"This site has no phone number, home address, grades or documents. I publish only details I am comfortable sharing.",
     footer:"TSIS #01 · Software Engineering"

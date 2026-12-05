@@ -6,7 +6,7 @@
 | Page texts (kk / ru / en) | Written from the student's own information; translations made with AI and reviewed by the student | The student | The student's own work |
 | Timeline graphic on the home page | Inline SVG drawn in `index.html` | The student | The student's own work |
 | Fonts | System fonts of the visitor's device (Segoe UI, Roboto, Arial, etc.), nothing is downloaded | Device vendors | Not distributed with this site |
-| `docs/evidence/desktop_kk.png`, `mobile_en.png` | Screenshots of this site | The student | The student's own work |
+| `docs/evidence/desktop_kk.png`, `mobile_en.png`, `hosted_desktop.png`, `hosted_mobile.png`, `hosted_desktop_kk.png`, `hosted_mobile_kk.png` | Screenshots of this site | The student | The student's own work |
 
 No photographs, icons, external CSS frameworks, JavaScript libraries or other reused components are used.
 
