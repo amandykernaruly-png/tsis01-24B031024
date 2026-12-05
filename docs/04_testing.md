@@ -22,7 +22,7 @@ Status: not yet performed. To do: another person opens the site on a phone and a
 ## Defects and corrections
 
 - Found by automated tests: none.
-- Known item: the name and email in `src/app.js` are placeholders until the student replaces them (see the `fix` column of T-06).
+- Found by T-06: the email was still a placeholder; it was replaced with the real address in `src/app.js` and T-06 was re-run (PASS).
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

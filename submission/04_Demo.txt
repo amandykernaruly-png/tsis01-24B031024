@@ -1,4 +1,4 @@
-URL: https://<your-subdomain>.freedev.app
+URL: https://24b031024.freedev.app
 Commit: v1.0 (full 40-character SHA: <paste the result of: git rev-parse v1.0>)
 Test credentials: not required
 Known limitations:

@@ -1,2 +1,2 @@
-Repository: https://github.com/<your-account>/tsis01-<StudentID>
-Vibe platform project: https://<link of your vibe-coding project, or "not applicable">
+Repository: https://github.com/amandykernaruly-png/tsis01-24B031024
+Vibe platform project: not applicable (Claude chat, no public project link; exchanges are recorded in ai/)
