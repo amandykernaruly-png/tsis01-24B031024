@@ -2,15 +2,15 @@
 
 ## Student
 
-- Name: Amandyk
+- Name: Yernaruly Amandyk
 - Student ID: 24B030124
-- Group: Tue,16-19
+- Group: Tue, 16 - 19
 - University: KBTU, 3rd year, Computer Engineering and Software
 
 ## Links
 
 - Website (HTTPS): 
-- Repository: [***](https://github.com/amandykernaruly-png/tsis01-24B030124)
+- Repository: https://github.com/amandykernaruly-png/tsis01-24B030124
 - Release tag: v1.0
 
 ## Scope
