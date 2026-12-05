@@ -1,0 +1,7 @@
+URL: https://<your-subdomain>.freedev.app
+Commit: v1.0 (full 40-character SHA: <paste the result of: git rev-parse v1.0>)
+Test credentials: not required
+Known limitations:
+- Only the mandatory courses are completed, so there are no elective courses on the site yet.
+- The SFM animation work has no public link.
+- Automated checks ran only in Chromium on local files; deployed-site and other-browser checks are listed in docs/tests.csv.

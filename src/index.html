@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный сайт студента KBTU</title>
+  <meta name="description" content="Личный сайт студента KBTU: образование, интересы, планы.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">К содержимому</a>
+
+  <header class="top">
+    <nav class="nav" aria-label="Main">
+      <a href="#intro" data-i18n="nav_intro">Главная</a>
+      <a href="#education" data-i18n="nav_education">Образование</a>
+      <a href="#subjects" data-i18n="nav_subjects">Предметы</a>
+      <a href="#activities" data-i18n="nav_activities">Интересы</a>
+      <a href="#projects" data-i18n="nav_projects">Проекты</a>
+      <a href="#plans" data-i18n="nav_plans">Планы</a>
+      <a href="#contact" data-i18n="nav_contact">Контакты</a>
+      <a href="#privacy" data-i18n="nav_privacy">Приватность</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+      <button type="button" data-testid="lang-ru" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" data-testid="lang-en" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" data-section="intro" class="hero">
+      <p class="role" data-i18n="intro_role">Студент 3 курса KBTU</p>
+      <h1 id="name">Your Name</h1>
+      <p class="lead" data-i18n="intro_text">Учусь на специальности «Вычислительная техника и программное обеспечение», создаю анимацию в SFM и хочу в будущем работать учителем.</p>
+      <svg class="timeline" viewBox="0 0 600 40" role="img" aria-labelledby="tl-title">
+        <title id="tl-title">Animation timeline with keyframes</title>
+        <line x1="10" y1="20" x2="590" y2="20" class="tl-line"/>
+        <g class="tl-keys">
+          <rect x="60" y="13" width="14" height="14" transform="rotate(45 67 20)"/>
+          <rect x="190" y="13" width="14" height="14" transform="rotate(45 197 20)"/>
+          <rect x="320" y="13" width="14" height="14" transform="rotate(45 327 20)"/>
+          <rect x="450" y="13" width="14" height="14" transform="rotate(45 457 20)"/>
+        </g>
+        <rect class="playhead" x="9" y="4" width="3" height="32"/>
+      </svg>
+    </section>
+
+    <section id="education" data-section="education">
+      <h2 data-i18n="edu_title">Образование</h2>
+      <h3>KBTU</h3>
+      <p data-i18n="edu_kbtu">3 курс, специальность «Вычислительная техника и программное обеспечение».</p>
+      <h3 data-i18n="edu_schools">Школы</h3>
+      <ul class="plain">
+        <li><strong data-i18n="edu_s3">JOO High School (частная школа)</strong> <span data-i18n="edu_s3_g">10–11 классы</span></li>
+        <li><strong data-i18n="edu_s2">Средняя школа № 33</strong> <span data-i18n="edu_s2_g">6–9 классы</span></li>
+        <li><strong data-i18n="edu_s1">Школа № 154 имени И.К. Мандокки</strong> <span data-i18n="edu_s1_g">1–5 классы</span></li>
+      </ul>
+    </section>
+
+    <section id="subjects" data-section="subjects">
+      <h2 data-i18n="sub_title">Пройденные предметы</h2>
+      <p data-i18n="sub_text">Пока я прошёл только обязательный минимум программы своего курса. Элективных дисциплин ещё нет — список пополнится, когда я их пройду.</p>
+    </section>
+
+    <section id="activities" data-section="activities">
+      <h2 data-i18n="act_title">Интересы и достижения</h2>
+      <h3 data-i18n="act_int_h">Интересы</h3>
+      <p data-i18n="act_int">Читаю развлекательный контент и слушаю музыку самых разных жанров.</p>
+      <h3 data-i18n="act_ach_h">Достижения</h3>
+      <ul>
+        <li data-i18n="act_ach1">3 место на математической олимпиаде «Кенгуру».</li>
+        <li data-i18n="act_ach2">В частной школе помогал учителям: объяснял материал младшим ученикам и одноклассникам.</li>
+      </ul>
+      <h3 data-i18n="act_ext_h">Внеучебная активность</h3>
+      <p data-i18n="act_ext">Начал заниматься анимацией в программе SFM (Source Filmmaker).</p>
+    </section>
+
+    <section id="projects" data-section="projects">
+      <h2 data-i18n="prj_title">Проекты</h2>
+      <h3 data-i18n="prj_ue_h">Игра в Unreal Engine</h3>
+      <p data-i18n="prj_ue">Учебный игровой проект на Blueprints: уровень с респавном и чекпоинтами, зоной победы, переключателями и препятствиями, собираемыми предметами (монеты, щит, смена размера), полоской здоровья и жизнями на экране, лазанием по лестнице и стенам. Сейчас делаю бой с боссом.</p>
+      <h3 data-i18n="prj_other_h">Другие проекты</h3>
+      <ul>
+        <li data-i18n="prj_1">Анимация в SFM — учебные работы; публичной ссылки пока нет.</li>
+        <li data-i18n="prj_2">Этот сайт — создан с помощью ИИ (vibe coding) по документированному процессу: требования, дизайн, тесты, запуск.</li>
+        <li data-i18n="prj_3">Автоматический переводчик для игр на Ren'Py — сделал по просьбе знакомого.</li>
+      </ul>
+    </section>
+
+    <section id="plans" data-section="plans">
+      <h2 data-i18n="pl_title">Планы на будущее</h2>
+      <ol>
+        <li data-i18n="pl_1">Найти хорошую работу в своей сфере.</li>
+        <li data-i18n="pl_2">Если не получится — поступить в магистратуру и параллельно искать работу по специальности.</li>
+        <li data-i18n="pl_3">В дальнейшем — работать учителем.</li>
+      </ol>
+    </section>
+
+    <section id="contact" data-section="contact">
+      <h2 data-i18n="ct_title">Контакты</h2>
+      <p data-i18n="ct_text">Лучший способ связаться — написать на почту:</p>
+      <p><a id="email" href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+
+    <section id="privacy" data-section="privacy">
+      <h2 data-i18n="pv_title">Приватность</h2>
+      <p data-i18n="pv_text">На сайте нет номера телефона, домашнего адреса, оценок и документов. Я публикую только те сведения, которыми готов делиться.</p>
+    </section>
+  </main>
+
+  <footer><small data-i18n="footer">TSIS #01 · Software Engineering</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>

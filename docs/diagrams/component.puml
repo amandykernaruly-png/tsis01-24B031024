@@ -1,0 +1,21 @@
+@startuml
+title Personal website - components
+package "Browser" {
+  [index.html\n(structure, data-section, data-i18n)] as HTML
+  [style.css\n(look, themes, responsive)] as CSS
+  [app.js\n(dictionary T, setLang)] as JS
+  database "localStorage\n(key: lang)" as LS
+}
+node "InfinityFree hosting (HTTPS)" {
+  folder "htdocs" as HT
+}
+HT --> HTML : serves
+HT --> CSS : serves
+HT --> JS : serves
+HTML --> CSS : <link>
+HTML --> JS : <script>
+JS --> HTML : updates texts, lang, title
+JS --> LS : read / write language
+actor Visitor
+Visitor --> HTML : reads, clicks KK / RU / EN
+@enduml

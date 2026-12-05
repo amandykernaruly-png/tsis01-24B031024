@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant J as app.js
+    participant S as localStorage
+    V->>B: Open the page
+    B->>J: Load app.js
+    J->>S: Read saved language
+    S-->>J: kk / ru / en or empty
+    J->>B: setLang(saved or ru)
+    V->>B: Click lang-kk (or ru / en)
+    B->>J: setLang("kk")
+    J->>B: Set html lang, title, meta description
+    J->>B: Replace text of all data-i18n elements
+    J->>B: Update aria-pressed on buttons
+    J->>S: Save "kk"
+    B-->>V: Page shown in Kazakh

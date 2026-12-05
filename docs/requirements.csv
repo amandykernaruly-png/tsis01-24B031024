@@ -1,0 +1,36 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch language between Kazakh, Russian and English on the page",high,1
+FR-02,FR,,"Switching language also changes the html lang attribute, the page title and the meta description",high,1
+FR-03,FR,,Home section shows a short introduction and the student's role,high,1
+FR-04,FR,,"Education section shows KBTU, the major and previous schools",high,1
+FR-05,FR,,Subjects section honestly states that only the mandatory minimum is completed,medium,1
+FR-06,FR,,"Interests, achievements and extracurricular activities section",medium,1
+FR-07,FR,,"Projects section lists the Unreal Engine game, SFM animation, this website and the Ren'Py translator",high,1
+FR-08,FR,,Future plans section,medium,1
+FR-09,FR,,Contact by email and a short privacy statement,high,1
+FR-10,FR,,Navigation links reach every section; a skip-to-content link exists,medium,1
+FR-11,FR,,The chosen language is remembered on the next visit,low,2
+NFR-01,NFR,,Responsive: no horizontal scrolling on a 375 px wide screen,high,1
+NFR-02,NFR,,"Accessibility: alt text for images, visible keyboard focus, aria-pressed on language buttons, readable contrast",high,1
+NFR-03,NFR,,"Privacy: no phone number, home address, grades or documents are published",high,1
+NFR-04,NFR,,"Security: HTTPS only, no secrets in the repository, no third-party scripts",high,1
+NFR-05,NFR,,"Performance: static site with no external resources, loads without a build step",medium,1
+NFR-06,NFR,,"Maintainability: texts are kept in one dictionary in app.js, styles in one CSS file",medium,1
+NFR-07,NFR,,Usability: language buttons are visible at the top of the page on desktop and mobile,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand it in my language,high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh so that I understand it in my language,high,1
+US-03,US,FR-01,As a visitor I want to read the site in English so that international readers can understand it,high,1
+US-04,US,FR-04,As a visitor I want to see the student's education so that I know where they study and studied,high,1
+US-05,US,FR-07,As a visitor I want to see the student's projects so that I can judge their skills,high,1
+US-06,US,FR-09,As a visitor I want to contact the student without seeing private data,high,1
+US-07,US,NFR-01,As a mobile visitor I want the page to fit my screen so that I do not scroll sideways,high,1
+US-08,US,FR-11,As a returning visitor I want my language to be remembered so that I do not switch every time,low,2
+AC-01,AC,US-01,"Given the home page, When I select RU, Then html lang is ru and the text is Russian",high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then html lang is kk and the text is Kazakh",high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then html lang is en and the text is English",high,1
+AC-04,AC,US-04,"Given the Education section, When I read it in any language, Then KBTU, the major and the three schools are listed",high,1
+AC-05,AC,US-05,"Given the Projects section, When I read it in any language, Then the Unreal Engine game, SFM animation, this website and the Ren'Py translator are listed",high,1
+AC-06,AC,US-06,"Given the Contact section, When I open it, Then an email link is shown",high,1
+AC-07,AC,US-06,"Given the whole page, When I read the text in any language, Then no phone number is shown and the privacy statement is present",high,1
+AC-08,AC,US-07,"Given a 375 px wide screen, When I open the page in any language, Then the page width equals the screen width",high,1
+AC-09,AC,US-08,"Given I selected KK, When I reload the page, Then html lang is still kk",low,2
